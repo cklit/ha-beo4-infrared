@@ -1,6 +1,7 @@
 {
   "domain": "beo4_infrared",
   "name": "Beo4 Infrared",
+  "categories": ["buttons_remotes", "media_entertainment.speakers_audio", "media_entertainment.tv_streaming"],
   "codeowners": ["@cklit"],
   "config_flow": true,
   "dependencies": ["infrared"],
